@@ -21,6 +21,7 @@ class TallerLocal : Taller() {
     override fun crearProducto(): Producto = ProductoLocal()
 }
 
+
 class FactoryMethodDemo {
     fun ejecutar(): String {
         return TallerLocal().prepararPedido()
