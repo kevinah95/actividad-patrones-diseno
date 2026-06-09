@@ -4,6 +4,10 @@ interface ProductoPendienteFactoryMethod {
     fun descripcion(): String
 }
 
+interface Producto {
+    fun descripcion(): String
+}
+
 abstract class TallerPendiente {
     fun prepararPedido(): String {
         val producto = crearProductoPendiente()
@@ -16,6 +20,8 @@ abstract class TallerPendiente {
             override fun descripcion(): String = "producto temporal"
         }
     }
+
+    abstract fun crearProducto(): Producto
 }
 
 class FactoryMethodDemo {
